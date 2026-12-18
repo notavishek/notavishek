@@ -13,7 +13,7 @@
   <line x1="24" y1="42" x2="406" y2="42" stroke="#25292E" stroke-width="1"/>
 
   <!-- 2x2 Metric Grid -->
-  <text x="24" y="88" fill="#F3EFE6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="30" font-weight="600">130</text>
+  <text x="24" y="88" fill="#F3EFE6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="30" font-weight="600">133</text>
   <text x="24" y="107" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12">Contributions</text>
 
   <text x="224" y="88" fill="#82ACE8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="30" font-weight="600">1d</text>
@@ -38,9 +38,9 @@
   <line x1="466" y1="91" x2="852" y2="91" stroke="#25292E" stroke-width="0.8" stroke-dasharray="3 3"/>
 
   <!-- Sparkline Area + Path -->
-  <polygon points="466,124 466,121 479.3,121 492.6,121 505.9,121 519.2,121 532.6,121 545.9,121 559.2,121 572.5,121 585.8,117.5 599.1,121 612.4,61 625.7,75.1 639,117.5 652.3,117.5 665.7,106.9 679,103.4 692.3,121 705.6,121 718.9,106.9 732.2,99.8 745.5,85.7 758.8,99.8 772.1,121 785.4,121 798.8,92.8 812.1,121 825.4,110.4 838.7,121 852,96.3 852,124" fill="url(#sparkFill-dark)"/>
-  <polyline points="466,121 479.3,121 492.6,121 505.9,121 519.2,121 532.6,121 545.9,121 559.2,121 572.5,121 585.8,117.5 599.1,121 612.4,61 625.7,75.1 639,117.5 652.3,117.5 665.7,106.9 679,103.4 692.3,121 705.6,121 718.9,106.9 732.2,99.8 745.5,85.7 758.8,99.8 772.1,121 785.4,121 798.8,92.8 812.1,121 825.4,110.4 838.7,121 852,96.3" fill="none" stroke="#82ACE8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-  <circle cx="852" cy="96.3" r="3.5" fill="#82ACE8"/>
+  <polygon points="466,124 466,121 479.3,121 492.6,121 505.9,121 519.2,121 532.6,121 545.9,121 559.2,121 572.5,117.5 585.8,121 599.1,61 612.4,75.1 625.7,117.5 639,117.5 652.3,106.9 665.7,103.4 679,121 692.3,121 705.6,106.9 718.9,99.8 732.2,85.7 745.5,99.8 758.8,121 772.1,121 785.4,92.8 798.8,121 812.1,110.4 825.4,121 838.7,85.7 852,121 852,124" fill="url(#sparkFill-dark)"/>
+  <polyline points="466,121 479.3,121 492.6,121 505.9,121 519.2,121 532.6,121 545.9,121 559.2,121 572.5,117.5 585.8,121 599.1,61 612.4,75.1 625.7,117.5 639,117.5 652.3,106.9 665.7,103.4 679,121 692.3,121 705.6,106.9 718.9,99.8 732.2,85.7 745.5,99.8 758.8,121 772.1,121 785.4,92.8 798.8,121 812.1,110.4 825.4,121 838.7,85.7 852,121" fill="none" stroke="#82ACE8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="852" cy="121" r="3.5" fill="#82ACE8"/>
 
   <!-- Language Spectrum Bar -->
   <rect x="466" y="148" width="118" height="7" rx="1.5" fill="#82ACE8"/>
