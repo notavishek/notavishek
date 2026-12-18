@@ -1,0 +1,67 @@
+<svg width="880" height="218" viewBox="0 0 880 218" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sparkFill-light" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1B3F72" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#1B3F72" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Left Panel: Telemetry 12M -->
+  <rect x="0.5" y="0.5" width="430" height="217" rx="10" fill="#F6F5F0" stroke="#DBD7CC"/>
+  <text x="24" y="30" fill="#5E5B54" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="1.4">TELEMETRY  ·  12M</text>
+  <text x="406" y="30" text-anchor="end" fill="#1B3F72" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="1.2">ROLLING 12M</text>
+  <line x1="24" y1="42" x2="406" y2="42" stroke="#DBD7CC" stroke-width="1"/>
+
+  <!-- 2x2 Metric Grid -->
+  <text x="24" y="88" fill="#121211" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="30" font-weight="600">61</text>
+  <text x="24" y="107" fill="#5E5B54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12">Contributions</text>
+
+  <text x="224" y="88" fill="#1B3F72" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="30" font-weight="600">3d</text>
+  <text x="224" y="107" fill="#5E5B54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12">Current Streak</text>
+
+  <line x1="24" y1="126" x2="406" y2="126" stroke="#DBD7CC" stroke-width="1"/>
+
+  <text x="24" y="166" fill="#121211" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24" font-weight="600">9d</text>
+  <text x="24" y="185" fill="#5E5B54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12">Longest Streak</text>
+
+  <text x="224" y="166" fill="#121211" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24" font-weight="600">16  ·  12</text>
+  <text x="224" y="185" fill="#5E5B54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12">Public Repos · PRs</text>
+
+  <!-- Right Panel: 30-Day Velocity & Language Spectrum -->
+  <rect x="446.5" y="0.5" width="433" height="217" rx="10" fill="#F6F5F0" stroke="#DBD7CC"/>
+  <text x="466" y="30" fill="#5E5B54" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="1.4">30-DAY VELOCITY &amp; STACK</text>
+  <text x="852" y="30" text-anchor="end" fill="#1B3F72" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="1.2">AUTO-SYNC</text>
+  <line x1="466" y1="42" x2="852" y2="42" stroke="#DBD7CC" stroke-width="1"/>
+
+  <!-- Subtle reference baselines -->
+  <line x1="466" y1="124" x2="852" y2="124" stroke="#DBD7CC" stroke-width="1"/>
+  <line x1="466" y1="91" x2="852" y2="91" stroke="#DBD7CC" stroke-width="0.8" stroke-dasharray="3 3"/>
+
+  <!-- Sparkline Area + Path -->
+  <polygon points="466,124 466,121 479.3,111 492.6,101 505.9,121 519.2,91 532.6,111 545.9,101 559.2,81 572.5,101 585.8,111 599.1,121 612.4,91 625.7,71 639,101 652.3,111 665.7,81 679,91 692.3,101 705.6,61 718.9,81 732.2,101 745.5,91 758.8,71 772.1,111 785.4,101 798.8,81 812.1,61 825.4,91 838.7,71 852,81 852,124" fill="url(#sparkFill-light)"/>
+  <polyline points="466,121 479.3,111 492.6,101 505.9,121 519.2,91 532.6,111 545.9,101 559.2,81 572.5,101 585.8,111 599.1,121 612.4,91 625.7,71 639,101 652.3,111 665.7,81 679,91 692.3,101 705.6,61 718.9,81 732.2,101 745.5,91 758.8,71 772.1,111 785.4,101 798.8,81 812.1,61 825.4,91 838.7,71 852,81" fill="none" stroke="#1B3F72" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="852" cy="81" r="3.5" fill="#1B3F72"/>
+
+  <!-- Language Spectrum Bar -->
+  <rect x="466" y="148" width="176" height="7" rx="1.5" fill="#1B3F72"/>
+    <rect x="644" y="148" width="98" height="7" rx="1.5" fill="#2E2E2C"/>
+    <rect x="744" y="148" width="56" height="7" rx="1.5" fill="#4F709D"/>
+    <rect x="802" y="148" width="33" height="7" rx="1.5" fill="#8A877F"/>
+    <rect x="837" y="148" width="15" height="7" rx="1.5" fill="#C5C2B7"/>
+  
+    <circle cx="470" cy="170.5" r="3.2" fill="#1B3F72"/>
+    <text x="478" y="174" fill="#121211" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11">JavaScript</text>
+    <text x="562" y="174" fill="#5E5B54" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">46%</text>
+    <circle cx="600" cy="170.5" r="3.2" fill="#2E2E2C"/>
+    <text x="608" y="174" fill="#121211" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11">Python</text>
+    <text x="692" y="174" fill="#5E5B54" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">26%</text>
+    <circle cx="730" cy="170.5" r="3.2" fill="#4F709D"/>
+    <text x="738" y="174" fill="#121211" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11">TypeScript</text>
+    <text x="822" y="174" fill="#5E5B54" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">15%</text>
+    <circle cx="470" cy="189.5" r="3.2" fill="#8A877F"/>
+    <text x="478" y="193" fill="#121211" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11">C / C++ / C#</text>
+    <text x="562" y="193" fill="#5E5B54" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">9%</text>
+    <circle cx="600" cy="189.5" r="3.2" fill="#C5C2B7"/>
+    <text x="608" y="193" fill="#121211" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11">Other</text>
+    <text x="692" y="193" fill="#5E5B54" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">4%</text>
+</svg>

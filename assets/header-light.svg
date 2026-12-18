@@ -1,0 +1,36 @@
+<svg width="880" height="204" viewBox="0 0 880 204" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="dotgrid-light" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.7" fill="#FFFFFF" fill-opacity="0.06"/>
+    </pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="879" height="203" rx="10" fill="#0C0D0C" stroke="#1E201E"/>
+  <rect x="1" y="1" width="878" height="202" rx="9.5" fill="url(#dotgrid-light)"/>
+
+  <!-- Subtle architectural corner registration ticks -->
+  <path d="M14 26V14H26M854 14H866V26M866 178V190H854M26 190H14V178" stroke="#82ACE8" stroke-opacity="0.55" stroke-width="1.2" stroke-linecap="square"/>
+
+  <!-- Couture Interlace #13 Monogram -->
+  
+  <g transform="translate(412, 22) scale(0.875)">
+    <rect x="1" y="1" width="62" height="62" rx="14" fill="#0C0D0C" stroke="#2D2E2C" stroke-width="2"/>
+    <path d="M29 16H35C45.8 16 52 22.8 52 32C52 41.2 45.8 48 35 48H29V46H34.6C42.6 46 46.4 40.4 46.4 32C46.4 23.6 42.6 18 34.6 18H29V16Z" fill="#F3EFE6"/>
+    <rect x="29" y="16" width="2.4" height="32" fill="#F3EFE6"/>
+    <rect x="26" y="16" width="6.5" height="1.7" fill="#F3EFE6"/>
+    <rect x="26" y="46.3" width="6.5" height="1.7" fill="#F3EFE6"/>
+    <path d="M24.8 15.5H29.4L40.4 48H34.4L24.8 15.5Z" fill="#0C0D0C" stroke="#0C0D0C" stroke-width="3.2"/>
+    <path d="M12.5 48L24.8 15.5H26.8L15.4 48H12.5Z" fill="#F3EFE6"/>
+    <path d="M24.8 15.5H29.2L40.2 48H34.4L24.8 15.5Z" fill="#F3EFE6"/>
+    <rect x="17.2" y="36.8" width="14.5" height="1.8" fill="#F3EFE6"/>
+    <rect x="10.2" y="46.3" width="7.8" height="1.7" fill="#F3EFE6"/>
+    <rect x="32.2" y="46.3" width="10.2" height="1.7" fill="#F3EFE6"/>
+  </g>
+
+  <text x="440" y="102" text-anchor="middle" fill="#82ACE8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="500" letter-spacing="3.2">AVISHEK DAS  ·  SOFTWARE ENGINEER</text>
+
+  <text x="440" y="135" text-anchor="middle" fill="#F3EFE6" font-family="Georgia, Cambria, 'Times New Roman', serif" font-style="italic" font-size="22" letter-spacing="0.2">&#8220;He who can have patience can have what he will.&#8221;</text>
+
+  <text x="440" y="162" text-anchor="middle" fill="#9CA3AF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Co-Founder &amp; Software Engineer at QbitKernels  ·  Full-Stack Web, Security APIs, Chrome MV3 &amp; Multilingual NLP</text>
+
+  <text x="440" y="185" text-anchor="middle" fill="#6E7681" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.4">CHATTOGRAM, BD  ·  AVISHEK.AMI.BD  ·  B.SC. CSE, IIUC</text>
+</svg>

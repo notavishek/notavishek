@@ -1,0 +1,56 @@
+name: Update Profile Telemetry & Contribution Snake
+
+on:
+  schedule:
+    # Sync every 6 hours
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - 'assets/**'
+
+permissions:
+  contents: write
+
+jobs:
+  update-profile:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate Obsidian & Blueprint Cobalt Contribution Snake
+        uses: Platane/snk/svg-only@v3
+        env:
+          GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/snake-dark.svg?palette=github-dark&color_snake=#F3EFE6&color_dots=#161B22,#1B2D45,#2A4E7C,#4D7DBB,#82ACE8
+            assets/snake-light.svg?palette=github-light&color_snake=#121211&color_dots=#EAE7DE,#C8D6E8,#8AA9CE,#446FA6,#1B3F72
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Generate Editorial Header, Telemetry Cockpit & Shipped Feed SVGs
+        env:
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+          PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/generate.mjs
+
+      - name: Commit and push updated SVGs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/
+          if git diff --cached --quiet; then
+            echo "No telemetry changes to commit."
+          else
+            git commit -m "chore(telemetry): refresh profile SVGs"
+            git push
+          fi
