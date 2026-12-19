@@ -6,11 +6,11 @@
   <rect x="0.5" y="0.5" width="879" height="157" rx="10" fill="#0F1114" stroke="#25292E"/>
   <text x="20" y="24" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="1.4">RECENTLY SHIPPED  ·  LIVE ACTIVITY FEED</text>
   <circle cx="716" cy="20.5" r="3" fill="#82ACE8" class="live-dot"/>
-  <text x="726" y="24" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="0.8">2026-12-19 11:29 UTC</text>
+  <text x="726" y="24" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="0.8">2026-12-19 16:32 UTC</text>
   <line x1="0.5" y1="38" x2="879.5" y2="38" stroke="#25292E" stroke-width="1"/>
   
   
-  <text x="20" y="61" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">19h ago</text>
+  <text x="20" y="61" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">1d ago</text>
   <text x="94" y="61" fill="#82ACE8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">avishek-portfolio</text>
   <text x="292" y="61" fill="#F3EFE6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12">Swap Education and Technical Skills in CV and update PDF</text>
   <rect x="802" y="48" width="58" height="18" rx="4" fill="#14171B" stroke="#25292E"/>
@@ -22,7 +22,7 @@
   <rect x="802" y="86" width="58" height="18" rx="4" fill="#14171B" stroke="#25292E"/>
   <text x="831" y="98.5" text-anchor="middle" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" letter-spacing="0.8">PUBLIC</text>
   <line x1="20" y1="114" x2="860" y2="114" stroke="#25292E" stroke-width="1"/>
-  <text x="20" y="137" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">18d ago</text>
+  <text x="20" y="137" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">19d ago</text>
   <text x="94" y="137" fill="#82ACE8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">OTP-service</text>
   <text x="292" y="137" fill="#F3EFE6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12">chore: clean up obsolete deploy configs, fix Vercel root …</text>
   <rect x="802" y="124" width="58" height="18" rx="4" fill="#14171B" stroke="#25292E"/>
