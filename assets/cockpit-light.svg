@@ -16,7 +16,7 @@
   <text x="24" y="88" fill="#121211" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="30" font-weight="600">145</text>
   <text x="24" y="107" fill="#5E5B54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12">Contributions</text>
 
-  <text x="224" y="88" fill="#1B3F72" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="30" font-weight="600">3d</text>
+  <text x="224" y="88" fill="#1B3F72" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="30" font-weight="600">0d</text>
   <text x="224" y="107" fill="#5E5B54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12">Current Streak</text>
 
   <line x1="24" y1="126" x2="406" y2="126" stroke="#DBD7CC" stroke-width="1"/>
@@ -38,8 +38,8 @@
   <line x1="466" y1="91" x2="852" y2="91" stroke="#DBD7CC" stroke-width="0.8" stroke-dasharray="3 3"/>
 
   <!-- Sparkline Area + Path -->
-  <polygon points="466,124 466,121 479.3,117.5 492.6,121 505.9,61 519.2,75.1 532.6,117.5 545.9,117.5 559.2,106.9 572.5,103.4 585.8,121 599.1,121 612.4,106.9 625.7,99.8 639,85.7 652.3,99.8 665.7,121 679,121 692.3,92.8 705.6,121 718.9,110.4 732.2,121 745.5,85.7 758.8,121 772.1,113.9 785.4,121 798.8,121 812.1,113.9 825.4,103.4 838.7,110.4 852,121 852,124" fill="url(#sparkFill-light)"/>
-  <polyline points="466,121 479.3,117.5 492.6,121 505.9,61 519.2,75.1 532.6,117.5 545.9,117.5 559.2,106.9 572.5,103.4 585.8,121 599.1,121 612.4,106.9 625.7,99.8 639,85.7 652.3,99.8 665.7,121 679,121 692.3,92.8 705.6,121 718.9,110.4 732.2,121 745.5,85.7 758.8,121 772.1,113.9 785.4,121 798.8,121 812.1,113.9 825.4,103.4 838.7,110.4 852,121" fill="none" stroke="#1B3F72" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <polygon points="466,124 466,117.5 479.3,121 492.6,61 505.9,75.1 519.2,117.5 532.6,117.5 545.9,106.9 559.2,103.4 572.5,121 585.8,121 599.1,106.9 612.4,99.8 625.7,85.7 639,99.8 652.3,121 665.7,121 679,92.8 692.3,121 705.6,110.4 718.9,121 732.2,85.7 745.5,121 758.8,113.9 772.1,121 785.4,121 798.8,113.9 812.1,103.4 825.4,110.4 838.7,121 852,121 852,124" fill="url(#sparkFill-light)"/>
+  <polyline points="466,117.5 479.3,121 492.6,61 505.9,75.1 519.2,117.5 532.6,117.5 545.9,106.9 559.2,103.4 572.5,121 585.8,121 599.1,106.9 612.4,99.8 625.7,85.7 639,99.8 652.3,121 665.7,121 679,92.8 692.3,121 705.6,110.4 718.9,121 732.2,85.7 745.5,121 758.8,113.9 772.1,121 785.4,121 798.8,113.9 812.1,103.4 825.4,110.4 838.7,121 852,121" fill="none" stroke="#1B3F72" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
   <circle cx="852" cy="121" r="3.5" fill="#1B3F72"/>
 
   <!-- Language Spectrum Bar -->
