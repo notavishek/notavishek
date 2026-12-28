@@ -299,8 +299,8 @@ function getFallbackMetrics() {
       },
       {
         time: 'recent',
-        repo: 'OTP-service',
-        msg: 'Stateless $0 Email OTP microservice with HMAC-SHA256 & 25 tests',
+        repo: 'dOTPost',
+        msg: 'Multi-tenant Email OTP engine with Redis Lua, PostgreSQL & 104 tests',
         tag: 'PUBLIC',
       },
       {

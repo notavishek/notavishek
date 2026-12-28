@@ -46,7 +46,7 @@
 
 | # | System | Stack | Focus | Links |
 | :---: | :--- | :--- | :--- | :--- |
-| `01` | **Free OTP Service** | Node.js · Express 5 · Upstash Redis · Vercel | Stateless $0 email OTP microservice with HMAC-SHA256, lockout guards & 25 automated tests | [Live](https://otp-service-dun.vercel.app) · [Code](https://github.com/notavishek/OTP-service) |
+| `01` | **dOTPost** | Node.js · Express 5 · Redis Lua · PostgreSQL · Docker | Open-source Email OTP engine (SaaS + self-hosted) with atomic Lua verify, AES-256-GCM senders, DNS X-Ray & 104 tests | [Live](https://dotpost.asf.run) · [Code](https://github.com/notavishek/dOTPost) |
 | `02` | **Claude Continuity Bridge** | Node.js · Chrome MV3 · MAIN-world SSE | Zero-dependency loopback server & Side Panel for persistent multi-thread AI memory | [Case Study](https://avishek.ami.bd/projects/claude-continuity-bridge) · [Code](https://github.com/notavishek/claude-continuity-bridge) |
 | `03` | **Tri-lingual Hate Speech Thesis** | PyTorch · XLM-RoBERTa (270M) · NLP | Multi-task fusion across 90,710 Bangla, English & Banglish samples from 6 datasets | [Case Study](https://avishek.ami.bd/projects/bangla-hate-speech-thesis) · [Code](https://github.com/notavishek/thesis) |
 | `04` | **MRSL Web Portal — IIUC** | Full-Stack Web · QbitKernels | Production research lab platform for IIUC Dept. of EEE uniting faculty, alumni & publications | [Live](https://mrsl.iiuc.ac.bd) · [Case Study](https://avishek.ami.bd/projects/mrsl-web-portal) |
