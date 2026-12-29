@@ -13,7 +13,7 @@
   <line x1="24" y1="42" x2="406" y2="42" stroke="#DBD7CC" stroke-width="1"/>
 
   <!-- 2x2 Metric Grid -->
-  <text x="24" y="88" fill="#121211" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="30" font-weight="600">182</text>
+  <text x="24" y="88" fill="#121211" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="30" font-weight="600">185</text>
   <text x="24" y="107" fill="#5E5B54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12">Contributions</text>
 
   <text x="224" y="88" fill="#1B3F72" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="30" font-weight="600">3d</text>
@@ -38,8 +38,8 @@
   <line x1="466" y1="91" x2="852" y2="91" stroke="#DBD7CC" stroke-width="0.8" stroke-dasharray="3 3"/>
 
   <!-- Sparkline Area + Path -->
-  <polygon points="466,124 466,70 479.3,82 492.6,118 505.9,118 519.2,109 532.6,106 545.9,121 559.2,121 572.5,109 585.8,103 599.1,91 612.4,103 625.7,121 639,121 652.3,97 665.7,121 679,112 692.3,121 705.6,91 718.9,121 732.2,115 745.5,121 758.8,121 772.1,115 785.4,106 798.8,112 812.1,121 825.4,115 838.7,76 852,61 852,124" fill="url(#sparkFill-light)"/>
-  <polyline points="466,70 479.3,82 492.6,118 505.9,118 519.2,109 532.6,106 545.9,121 559.2,121 572.5,109 585.8,103 599.1,91 612.4,103 625.7,121 639,121 652.3,97 665.7,121 679,112 692.3,121 705.6,91 718.9,121 732.2,115 745.5,121 758.8,121 772.1,115 785.4,106 798.8,112 812.1,121 825.4,115 838.7,76 852,61" fill="none" stroke="#1B3F72" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <polygon points="466,124 466,76.7 479.3,87.1 492.6,118.4 505.9,118.4 519.2,110.6 532.6,108 545.9,121 559.2,121 572.5,110.6 585.8,105.3 599.1,94.9 612.4,105.3 625.7,121 639,121 652.3,100.1 665.7,121 679,113.2 692.3,121 705.6,94.9 718.9,121 732.2,115.8 745.5,121 758.8,121 772.1,115.8 785.4,108 798.8,113.2 812.1,121 825.4,115.8 838.7,81.9 852,61 852,124" fill="url(#sparkFill-light)"/>
+  <polyline points="466,76.7 479.3,87.1 492.6,118.4 505.9,118.4 519.2,110.6 532.6,108 545.9,121 559.2,121 572.5,110.6 585.8,105.3 599.1,94.9 612.4,105.3 625.7,121 639,121 652.3,100.1 665.7,121 679,113.2 692.3,121 705.6,94.9 718.9,121 732.2,115.8 745.5,121 758.8,121 772.1,115.8 785.4,108 798.8,113.2 812.1,121 825.4,115.8 838.7,81.9 852,61" fill="none" stroke="#1B3F72" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
   <circle cx="852" cy="61" r="3.5" fill="#1B3F72"/>
 
   <!-- Language Spectrum Bar -->
